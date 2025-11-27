@@ -1,0 +1,27 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="../../../../../source/repos/DarnaudJoaquin/TP2/obj/Debug/net8.0-windows/apphost.exe">
+    <BuildType Project="Release" />
+    <Platform Project="x64" />
+    <Properties Name="DebuggerProjectSystem">
+      <Property Name="AttachLaunchAction" Value="No" />
+      <Property Name="Environment" Value="Predeterminado" />
+      <Property Name="Executable" Value="C:\Users\joaqu\source\repos\DarnaudJoaquin\TP2\obj\Debug\net8.0-windows\apphost.exe" />
+      <Property Name="IORedirection" Value="Auto" />
+      <Property Name="LaunchingEngine" Value="00000000-0000-0000-0000-000000000000" />
+      <Property Name="LaunchSQLEngine" Value="No" />
+      <Property Name="PortSupplier" Value="00000000-0000-0000-0000-000000000000" />
+      <Property Name="RemoteMachine" Value="DESKTOP-U1ODOAQ" />
+      <Property Name="StartingDirectory" Value="C:\Users\joaqu\source\repos\DarnaudJoaquin\TP2\obj\Debug\net8.0-windows" />
+      <Property Name="UseLegacyDebugEngines" Value="No" />
+    </Properties>
+  </Project>
+  <Project Path="D:/Programacion/Ejercicio1/Ejercicio1.csproj" />
+  <Project Path="D:/Programacion/Ejercicio2/Ejercicio2.csproj" />
+  <Project Path="D:/Programacion/Tp2Darnaud/Tp2Darnaud.csproj" Id="6154343c-77a0-4c3c-af3f-b5fd30dd9718" />
+  <Project Path="TP3Data/TP3Data.csproj" Id="dbaf3c77-cf78-4615-881a-1365a5d5df09" />
+  <Project Path="Tp4EntitiFramework/Tp4EntitiFramework.csproj" Id="1829bf68-c52b-4a41-bc01-5bd44893e0eb" />
+</Solution>

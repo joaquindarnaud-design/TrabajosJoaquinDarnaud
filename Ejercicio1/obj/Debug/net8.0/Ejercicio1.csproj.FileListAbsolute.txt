@@ -1,0 +1,14 @@
+D:\Programacion\Ejercicio1\bin\Debug\net8.0\Ejercicio1.exe
+D:\Programacion\Ejercicio1\bin\Debug\net8.0\Ejercicio1.deps.json
+D:\Programacion\Ejercicio1\bin\Debug\net8.0\Ejercicio1.runtimeconfig.json
+D:\Programacion\Ejercicio1\bin\Debug\net8.0\Ejercicio1.dll
+D:\Programacion\Ejercicio1\bin\Debug\net8.0\Ejercicio1.pdb
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.AssemblyInfoInputs.cache
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.AssemblyInfo.cs
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.csproj.CoreCompileInputs.cache
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.dll
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\refint\Ejercicio1.dll
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.pdb
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\Ejercicio1.genruntimeconfig.cache
+D:\Programacion\Ejercicio1\obj\Debug\net8.0\ref\Ejercicio1.dll
